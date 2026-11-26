@@ -1,0 +1,35 @@
+{
+  "app_name": "JALIZ AI",
+  "versions": [
+    {
+      "id": "windows10_64",
+      "name": "Windows 10 - 64 Bit",
+      "platform": "windows",
+      "url": ""
+    },
+    {
+      "id": "windows10_32",
+      "name": "Windows 10 - 32 Bit",
+      "platform": "windows",
+      "url": ""
+    },
+    {
+      "id": "windows7_64",
+      "name": "Windows 7 - 64 Bit",
+      "platform": "windows",
+      "url": ""
+    },
+    {
+      "id": "windows7_32",
+      "name": "Windows 7 - 32 Bit",
+      "platform": "windows",
+      "url": ""
+    },
+    {
+      "id": "android",
+      "name": "Android APK",
+      "platform": "android",
+      "url": ""
+    }
+  ]
+}
