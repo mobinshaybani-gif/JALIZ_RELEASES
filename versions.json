@@ -1,3 +1,4 @@
+
 {
   "app_name": "JALIZ AI",
   "versions": [
@@ -5,31 +6,29 @@
       "id": "windows10_64",
       "name": "Windows 10 - 64 Bit",
       "platform": "windows",
-      "url": ""
+      "url": "https://github.com/mobinshaybani-gif/JALIZ_RELEASES/releases/download/v1.0.0/JALIZ_AI_Win64.exe",
+      "sha256": "3178eadbb8861bc453262fed6780104fcb2a747d80885e0737b186755c5f25c6"
     },
     {
       "id": "windows10_32",
       "name": "Windows 10 - 32 Bit",
       "platform": "windows",
-      "url": ""
+      "url": "https://github.com/mobinshaybani-gif/JALIZ_RELEASES/releases/download/v1.0.0/JALIZ_AI_Win32.exe",
+      "sha256": "09d1b19e9a163bca020fdba00e59f65b1363943fa659639fc9695a5e4e1c2a71"
     },
     {
       "id": "windows7_64",
       "name": "Windows 7 - 64 Bit",
       "platform": "windows",
-      "url": ""
+      "url": "https://github.com/mobinshaybani-gif/JALIZ_RELEASES/releases/download/v1.0.0/JALIZ_AI_Win7_64.exe",
+      "sha256": "0d0d699e55f2a552166bfd2f66ec6ef3d37740f6c7a2fd23d5a9999342f0e67f"
     },
     {
       "id": "windows7_32",
       "name": "Windows 7 - 32 Bit",
       "platform": "windows",
-      "url": ""
-    },
-    {
-      "id": "android",
-      "name": "Android APK",
-      "platform": "android",
-      "url": ""
+      "url": "https://github.com/mobinshaybani-gif/JALIZ_RELEASES/releases/download/v1.0.0/JALIZ_AI_Win7_32.exe",
+      "sha256": "de85a9a5c08613c8a288fbe171cae65ce8d4d7a3e9c1bb49aeb0b0011413cd23"
     }
   ]
 }
